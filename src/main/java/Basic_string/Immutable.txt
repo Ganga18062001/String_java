@@ -1,0 +1,16 @@
+why string ie immutable?
+
+- String object is catched in string pool
+- this is craeted object is shareb multiple refernce with same literal
+- in future , this one of refrence , literal is change , it effect on multiple
+refrence , that why it craete another object
+
+
+example-
+String s1 = "ram";      //object create at scp
+String s2 = "ram";
+String s3 = "ram";
+String s4 = "ram"  // in future this string is modify with "ganga" , it effect
+on all references then it create new object
+
+- that why , string is Immutable

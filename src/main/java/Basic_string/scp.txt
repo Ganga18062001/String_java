@@ -1,0 +1,35 @@
+-scp stand for string constant pool
+-before 1.6 version , string store inside method area
+-after 1.7 version , string is store inside heap
+
+
+
+--------------------------------------------------
+using new keyword
+--------------------------------------------------
+-String s1 = new String("Ram")
+- when we have create string using new keyword , it create two object , it
+store inside heap and scp(store object for future reference).
+
+---------------------------------
+String s1 = new String("Ram")
+String s2 = new String("Ram")
+
+In this case object create inside heap both s1,s2 string but in scp only one object
+is create
+
+--------------------------------------------------------------------
+//string literal
+------------------------------------------------------------------
+- String s2 = "Ganga";
+
+-It create , only one object , that present inside scp
+-JVM internally create object
+
+- In string literal case , garbage collection is not work in scp
+
+-----------------------------
+String s2 = "Ganga";
+String s5 = "Ganga";
+
+in this case only one object is craete inside scp

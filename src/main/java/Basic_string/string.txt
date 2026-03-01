@@ -1,0 +1,25 @@
+- string is non primitive data type
+- it does not have fix size
+-String is sequence of character
+-string is array of character
+- string is class in java
+syntax -
+
+public final class String extends Object impliments CharSequence,serializeable,comparable{
+
+
+}
+
+-object is all classes of parent class that why string is extends to Object
+-CharSequence is interface , it represent sequence of character
+-serializablle and comparable is also interface and  string class can be impliment
+
+- string is class , we can create object of string class
+
+String s  = new String();
+
+-----we can create string using three classes -------
+
+-String
+-StringBuffer
+-StringBuilder
