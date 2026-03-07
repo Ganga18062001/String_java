@@ -1,0 +1,77 @@
+string object class
+
+- it is immutable , one we have create object , we can not be change original string
+-we have use concate() method
+
+
+
+
+stringBuffer
+
+- It is mutable,one we have create object , we can change original string
+- we have use append() method
+
+
+   == (String and stringBuffer )
+
+   - both string are pointing to same object
+   - then true other wise false
+
+   Example -
+   String s1 = "Ganga";
+   String s2 = "Ganga";
+   s1 == s2;
+   //This case true , beacuse i create only one object inside scp
+
+   but-------
+
+   String s3 = new String("prasad");
+   String s4 = new String("prasad");
+
+   s3 == s4;
+   //in this case , false beacuse it create two diffrent object inside heap
+
+
+
+
+
+   equals()
+
+   -In string object class case , it check content comparerator
+   - beacuse equils() method is override
+
+   -In stringBuffer case , it check reference of object is deffrent
+   - also equals() method is not overriden
+
+---------diffrence of == and equals()---------
+
+==
+
+- it used for reference comparision
+-it must be both string have same object
+
+
+
+--------equals()-------
+
+- .equals() of object class is used for reference comparision
+-.equals() of string class is used for content comparision
+
+
+class Object{
+public boolean equals(Object obj){
+return "this==obj"//check reference
+}
+}
+
+---------------------------------------------
+    class String extends Object{
+
+  public boolean equals(Object obj){
+sout(s1.equals(s2));
+
+//it check content , beacuse string class is override equals() method of Object class
+
+}
+}
+

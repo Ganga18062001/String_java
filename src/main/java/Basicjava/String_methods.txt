@@ -1,0 +1,108 @@
+1) length method
+
+- a.lenth();
+
+- If we assign string is null , it throw exception in thread
+Example -
+String s = null;
+
+This all method of string class
+s.length();
+
+
+---------------------------------
+- isEmpty();
+
+- It return boolen value
+- It check in string , is empty or not;
+
+-----------------------------------
+equals();
+
+-It return boolean vakue
+- it check ,  content of string , if content is same it retun true
+
+example -
+
+String s1 = "Ram";
+String s2 = "Ram";
+boolean result = s1.equals(s2);//true
+
+-------equalsIgnoreCase()-----------
+-It ignore text , upper case to lower case and lower case to upper case
+String s1 = "Ram";
+String s2 = "ram";
+boolean result = s1.equalsIgnoreCase(s2);//true
+
+----compareTo----
+-It return interger value
+-String is used to compare two strings lexicographically or unicode , ex- a-97,b-98,c-99,d-100 like that
+Returns 0 → strings are equal
+
+Returns positive value → str1 > str2
+
+Returns negative value → str1 < str2
+
+-Two string of unicode is came , it return 0
+- If firts string is graeter than of secound string it return positive value
+-If first string is less than of secound string , it return negetive value
+
+-String is mainly used for sorting and comparing strings based on dictionary (lexicographical) order.
+
+
+---------------------compareToIgnoreCae()---------
+-it ignore same upper and lower case , it takes same unicode
+
+
+-------------+-----
+-deepak+10-20 //error according to bodmos
+-10+20+deepak+20   // 30deepak20
+
+-------concate()----
+
+String s1 = "Ganga";
+String s2 = "Prasad";
+s1.concat(s2);///GangaPrasad
+
+-------join()-------
+-join is static method of string class
+
+-static join(charSequence delimeter,charSequence element)
+
+String s1 = "Ganga";
+String s2 = "Prasad";
+sout(string.join(";",s1,s2))     //Ganga;Prasad
+
+- At delimeter place ,we can not be insert null ,n it shows exception  error
+
+-------subSequence()----------
+String s1 = "Gangaprasad";
+sout(s1.subSequence(2,9);   //ngapras
+sout(s1.substring(2);     //ngaprasad
+sout(s1.substring(2,9);    //ngapras
+
+
+-----replace()----
+-It replace to original string to new string
+
+String s1 = "India is my counttry";
+sout(s1.replace("is","was")); // India was my country
+
+------------------------------------------------
+1️⃣ replace()
+
+Used to replace all occurrences of a character or substring.
+
+It does NOT use regular expressions (regex).
+
+
+--------------------------------------------------
+2️⃣ replaceAll()
+
+Used to replace all matches of a regular expression (regex).
+
+
+-----------------------------------------------------
+3️⃣ replaceFirst()
+
+Replaces only the first occurrence of a regex match.
