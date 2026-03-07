@@ -48,7 +48,17 @@ public class String_methods {
 //        System.out.println(s2.substring(5));
 
         String s1 = "India is my counttry";
-        System.out.println(s1.replace("is","was"));
+//        System.out.println(s1.replace("is","was"));
+//        String result = s1.toCharArray();
+        System.out.println(s1.toCharArray());
+//        System.out.println(s1[0]);
+//        System.out.println(s1.toUpperCase());
+//        System.out.println(s1.toLowerCase());
+
+        int a = 10,b= 20;
+        String s2 = String.valueOf(a);
+        String s3 = String.valueOf(b);
+        System.out.println(s2+s3);
 
     }
 }
