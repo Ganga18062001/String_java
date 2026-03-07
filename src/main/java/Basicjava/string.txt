@@ -3,7 +3,7 @@
 -String is sequence of character
 -string is array of character
 - string is class in java
-syntax -
+String syntax -
 
 public final class String extends Object impliments CharSequence,serializeable,comparable{
 

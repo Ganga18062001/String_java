@@ -1,0 +1,9 @@
+-constructor does not have return type
+
+why passworod save in char array not string?
+
+- char is mutable and string is immutable that why we can not change password , we hava
+store password in char
+
+-In SCP , garbbage collection is not allowed
+- so any one can easily access password

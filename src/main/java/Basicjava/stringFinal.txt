@@ -1,0 +1,17 @@
+-----------FINAL---------
+
+-If we have use final keyword with any method , class or method , we can
+not use anywher or outside the class ,also we can not be inherite this class
+
+-----why string class is final -------
+
+
+-once we have declare final with string class we can not be modify
+properties and method of string class.
+
+---------stringBuffer()---------
+when we use final with stringBuffer(), we can modify original value
+Example
+final StringBuffer s1 = new StringBuffer("Ganga");
+s1.append("Prasad""
+in this case modify the original value
