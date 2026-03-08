@@ -1,0 +1,17 @@
+-Stringbuffer method is decrease the performance
+-Stringbuffer method is synchronized.
+-It is  thread-safe.
+- that why java introduce StringBuilder
+-stringBuilder increase performance of methods
+-StringBuilder method  is non-synchronzide which increase the method performance
+-It is not thread-safe.
+
+-----------Diffrence-----String--StringBuffer--StringBuilder-------
+          String                                                  StringBuffer                      StringBuilder
+
+-String store data heap area and scp                      - It store data in heap area           - It store data in heap area
+-string object is Immutable                               - object is mutable                     - Object is mutable
+-If data is frequently change it take more memory        - It take less memory                   - It takes less memory
+-Strings  method are non synchronized                  - all method are synchronized           - All method are non-synchronized
+-It is not thread safe                                    - It is thread safe                     - It is not thread safe
+-String performance is slow as compare to other           - more than string                       - more than StringBuffer
