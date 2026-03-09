@@ -106,3 +106,17 @@ Used to replace all matches of a regular expression (regex).
 3️⃣ replaceFirst()
 
 Replaces only the first occurrence of a regex match.
+
+
+-------type conversion----
+-valueOf() , it convert any type of data into string
+int a = 10;
+int b = 20;
+String s = String.valueOf(a+b);    //1020
+
+-toCharArray()
+syntax -
+        String s1 = "Deeepak";
+        System.out.println(s1.toCharArray());
+
+- it convert given string into character array
