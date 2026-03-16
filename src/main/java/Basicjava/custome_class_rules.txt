@@ -1,0 +1,13 @@
+-------custome class----------------
+1️⃣ Declare the class final
+2️⃣ Make all variables private and final
+3️⃣ Initialize variables using constructor
+4️⃣ Do not provide setter methods
+5️⃣ Return copies of mutable objects (if any)
+
+-class must be final
+-does not allowed setter method
+-use getter method
+-All field must be private and final
+-Initialize that field using constructor
+- USe getter  method for retrive value
