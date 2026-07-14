@@ -37,7 +37,7 @@ stringBuffer
 
    equals()
 
-   -In string object class case , it check content comparerator
+   -In string  class case , it check content comparerator
    - beacuse equils() method is override
 
    -In stringBuffer case , it check reference of object is deffrent

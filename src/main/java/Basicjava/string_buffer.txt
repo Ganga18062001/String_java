@@ -1,5 +1,5 @@
 -Stringbuffer method is decrease the performance
--Stringbuffer method is synchronized.
+-Stringbuffer all method is synchronized.
 -It is  thread-safe.
 - that why java introduce StringBuilder
 -stringBuilder increase performance of methods
